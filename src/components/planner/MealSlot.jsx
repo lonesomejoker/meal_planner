@@ -4,7 +4,7 @@ import { LiaPlusSolid } from 'react-icons/lia'
 import { LuUtensils } from 'react-icons/lu'
 import { MdDragIndicator } from 'react-icons/md'
 import { usePlannerContext } from '@/hooks/usePlannerContext'
-import { cn } from '@/lib/utils'
+import { cn, getRecipeImageSrcSet } from '@/lib/utils'
 
 /**
  * Single (day, mealSlot) cell styled after the clean matrix calendar design.
@@ -106,6 +106,10 @@ export function MealSlot({ day, dayLabel, slot, slotLabel }) {
             {recipe.image ? (
               <img
                 src={recipe.image}
+                srcSet={getRecipeImageSrcSet(recipe.image)}
+                sizes="64px"
+                width={64}
+                height={64}
                 alt={recipe.title}
                 loading="lazy"
                 decoding="async"

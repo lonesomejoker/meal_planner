@@ -10,7 +10,7 @@ import { cn } from '@/lib/utils'
  * crisp white typography on the left, and clear primary/secondary CTAs.
  */
 export function HeroPromoBanner() {
-  const { openAddRecipeModal, recipes, weeklyPlan } = usePlannerContext()
+  const { openAddRecipeModal, recipes, isLoading, weeklyPlan } = usePlannerContext()
 
   const plannedCount = Object.values(weeklyPlan).reduce(
     (sum, daySlots) => sum + Object.values(daySlots).filter(Boolean).length,
@@ -26,14 +26,26 @@ export function HeroPromoBanner() {
       aria-label="Weekly Meal Planner introduction"
       className="relative overflow-hidden rounded-3xl border border-[#E6E4DD] bg-[#161B1A] shadow-md"
     >
-      {/* Optimized WebP background photography with desktop-only Lenis scroll-scrub parallax */}
-      <img
-        src="/images/hero-banner.webp"
-        alt=""
-        aria-hidden="true"
-        fetchPriority="high"
-        className="hero-parallax-img absolute inset-0 h-full w-full object-cover object-right"
-      />
+      {/* Responsive WebP background photography with desktop-only Lenis scroll-scrub parallax */}
+      <picture className="contents">
+        <source
+          media="(max-width: 639px)"
+          srcSet="/images/hero-banner-mobile-480.webp 480w, /images/hero-banner-mobile.webp 800w"
+          sizes="calc(100vw - 2rem)"
+        />
+        <img
+          src="/images/hero-banner.webp"
+          srcSet="/images/hero-banner-960.webp 960w, /images/hero-banner.webp 1600w"
+          sizes="(max-width: 1600px) calc(100vw - 4rem), 1536px"
+          alt=""
+          aria-hidden="true"
+          width={1600}
+          height={520}
+          fetchPriority="high"
+          decoding="async"
+          className="hero-parallax-img absolute inset-0 h-full w-full object-cover object-right"
+        />
+      </picture>
 
       {/* Directional contrast gradient scrim keeping left white text crisp and right dishes vibrant */}
       <div
@@ -77,7 +89,7 @@ export function HeroPromoBanner() {
 
             <span className="caption hidden items-center gap-1.5 rounded-full border border-white/15 bg-black/25 px-3 py-1 text-white/90 backdrop-blur-sm sm:inline-flex">
               <FiShoppingBag className="h-3 w-3 text-emerald-300" aria-hidden="true" />
-              {recipes.length} Recipes &bull; {plannedCount}/21 Planned
+              {isLoading ? 'Loading Recipes…' : `${recipes.length} Recipes`} &bull; {plannedCount}/21 Planned
             </span>
           </div>
         </div>

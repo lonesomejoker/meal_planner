@@ -9,12 +9,13 @@ import {
 import { lazy, Suspense, useState } from 'react'
 import { LuClock } from 'react-icons/lu'
 import { HeroPromoBanner } from '@/components/planner/HeroPromoBanner'
-import { PageSkeleton } from '@/components/planner/PageSkeleton'
+import { BelowHeroSkeleton } from '@/components/planner/PageSkeleton'
 import { QuickAssignModal } from '@/components/planner/QuickAssignModal'
 import { WeeklyPlannerGrid } from '@/components/planner/WeeklyPlannerGrid'
 import { RecipeListPanel } from '@/components/recipes/RecipeListPanel'
 import { ShoppingListPanel } from '@/components/shopping/ShoppingListPanel'
 import { usePlannerContext } from '@/hooks/usePlannerContext'
+import { getRecipeImageSrcSet } from '@/lib/utils'
 import { formatCookingTime } from '@/utils/recipeFilterUtils'
 
 // Lazy-load the Add Recipe form modal so Zod + React Hook Form only load when needed
@@ -78,37 +79,39 @@ export default function PlannerPage() {
       onDragEnd={handleDragEnd}
       onDragCancel={() => setActiveDragRecipe(null)}
     >
-      {isLoading ? (
-        <PageSkeleton />
-      ) : (
-        <div className="space-y-8 sm:space-y-10">
-          {/* Hero Promo Banner */}
-          <HeroPromoBanner />
+      <div className="space-y-8 sm:space-y-10">
+        {/* Hero Promo Banner rendered immediately for fast LCP discovery */}
+        <HeroPromoBanner />
 
-          {/* Row 1: Full-width Recipe Catalog */}
-          <section id="section-recipes" aria-label="Recipe catalog" className="scroll-mt-20">
-            <RecipeListPanel />
-          </section>
+        {isLoading ? (
+          <BelowHeroSkeleton />
+        ) : (
+          <>
+            {/* Row 1: Full-width Recipe Catalog */}
+            <section id="section-recipes" aria-label="Recipe catalog" className="scroll-mt-20">
+              <RecipeListPanel />
+            </section>
 
-          {/* Row 2: Full-width 7-Day Weekly Meal Plan */}
-          <section id="section-planner" aria-label="Weekly meal plan" className="scroll-mt-20">
-            <WeeklyPlannerGrid />
-          </section>
+            {/* Row 2: Full-width 7-Day Weekly Meal Plan */}
+            <section id="section-planner" aria-label="Weekly meal plan" className="scroll-mt-20">
+              <WeeklyPlannerGrid />
+            </section>
 
-          {/* Row 3: Full-width Auto-Generated Shopping List */}
-          <section id="section-shopping" aria-label="Shopping list" className="scroll-mt-20">
-            <ShoppingListPanel />
-          </section>
+            {/* Row 3: Full-width Auto-Generated Shopping List */}
+            <section id="section-shopping" aria-label="Shopping list" className="scroll-mt-20">
+              <ShoppingListPanel />
+            </section>
 
-          <QuickAssignModal />
+            <QuickAssignModal />
+          </>
+        )}
 
-          {isAddRecipeOpen ? (
-            <Suspense fallback={null}>
-              <AddRecipeModal />
-            </Suspense>
-          ) : null}
-        </div>
-      )}
+        {isAddRecipeOpen ? (
+          <Suspense fallback={null}>
+            <AddRecipeModal />
+          </Suspense>
+        ) : null}
+      </div>
 
       <DragOverlay dropAnimation={null}>
         {activeDragRecipe ? (
@@ -116,6 +119,10 @@ export default function PlannerPage() {
             {activeDragRecipe.image ? (
               <img
                 src={activeDragRecipe.image}
+                srcSet={getRecipeImageSrcSet(activeDragRecipe.image)}
+                sizes="48px"
+                width={48}
+                height={48}
                 alt=""
                 className="h-12 w-12 shrink-0 object-contain"
               />

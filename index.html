@@ -4,12 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mise &amp; Plan | Weekly Meal Planner &amp; Shopping List</title>
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/hero-banner-mobile.webp"
+      imagesrcset="/images/hero-banner-mobile-480.webp 480w, /images/hero-banner-mobile.webp 800w"
+      imagesizes="calc(100vw - 2rem)"
+      media="(max-width: 639px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/hero-banner.webp"
+      imagesrcset="/images/hero-banner-960.webp 960w, /images/hero-banner.webp 1600w"
+      imagesizes="(max-width: 1600px) calc(100vw - 4rem), 1536px"
+      media="(min-width: 640px)"
+      fetchpriority="high"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      />
+    </noscript>
   </head>
   <body class="bg-[#F4F3EF] text-stone-900 antialiased">
     <div id="root"></div>

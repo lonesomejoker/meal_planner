@@ -13,7 +13,7 @@ import { RecipeCardDetailsOverlay } from '@/components/recipes/RecipeCardDetails
 import { Button } from '@/components/ui/button'
 import { TYPOGRAPHY } from '@/constants/typography'
 import { usePlannerContext } from '@/hooks/usePlannerContext'
-import { cn } from '@/lib/utils'
+import { cn, getRecipeImageSrcSet } from '@/lib/utils'
 import { formatCookingTime } from '@/utils/recipeFilterUtils'
 
 const DIET_ICON_MAP = {
@@ -28,7 +28,7 @@ const DIET_ICON_MAP = {
  * with overhanging circular cutout dish image, Select & Plan on bottom-left,
  * and upward-expanding info trigger on bottom-right.
  */
-export function RecipeCard({ recipe }) {
+export function RecipeCard({ recipe, isAboveFold = false }) {
   const { selectedRecipe, setSelectedRecipe, setAssignModalState } =
     usePlannerContext()
   const [isDetailsOpen, setIsDetailsOpen] = useState(false)
@@ -72,8 +72,12 @@ export function RecipeCard({ recipe }) {
           {recipe.image ? (
             <img
               src={recipe.image}
+              srcSet={getRecipeImageSrcSet(recipe.image)}
+              sizes="96px"
+              width={96}
+              height={96}
               alt={recipe.title}
-              loading="lazy"
+              loading={isAboveFold ? 'eager' : 'lazy'}
               decoding="async"
               className="h-full w-full rounded-full object-contain drop-shadow-[0_8px_12px_rgba(28,25,23,0.18)]"
             />

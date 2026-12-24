@@ -1,4 +1,3 @@
-import Lenis from 'lenis'
 import { useEffect } from 'react'
 
 let activeLenis = null
@@ -19,8 +18,8 @@ export function scrollToSection(sectionId) {
 }
 
 /**
- * Initializes Lenis smooth scrolling with inertia/scrub physics and exposes
- * --lenis-scroll / --lenis-progress CSS variables for zero-rerender scroll-scrub effects.
+ * Initializes Lenis smooth scrolling only on desktop viewports (>= 768px)
+ * where scroll-scrub hero parallax is active, avoiding idle RAF work on mobile.
  */
 export function useLenisScroll() {
   useEffect(() => {
@@ -29,39 +28,51 @@ export function useLenisScroll() {
     const prefersReducedMotion = window.matchMedia(
       '(prefers-reduced-motion: reduce)'
     ).matches
-    if (prefersReducedMotion) return undefined
+    const isDesktop = window.matchMedia('(min-width: 768px)').matches
+    if (prefersReducedMotion || !isDesktop) return undefined
 
-    const lenis = new Lenis({
-      lerp: 0.085,
-      duration: 1.2,
-      smoothWheel: true,
-      wheelMultiplier: 0.9,
-      touchMultiplier: 1.4,
-    })
-
-    activeLenis = lenis
-
-    const root = document.documentElement
-    root.style.setProperty('--lenis-scroll', '0px')
-    root.style.setProperty('--lenis-progress', '0')
-
-    lenis.on('scroll', ({ scroll, progress }) => {
-      root.style.setProperty('--lenis-scroll', `${scroll.toFixed(1)}px`)
-      root.style.setProperty('--lenis-progress', `${progress.toFixed(4)}`)
-    })
-
+    let cancelled = false
     let rafId = 0
-    const raf = (time) => {
-      lenis.raf(time)
+    let lenisInstance = null
+
+    import('lenis').then(({ default: Lenis }) => {
+      if (cancelled) return
+
+      const lenis = new Lenis({
+        lerp: 0.085,
+        duration: 1.2,
+        smoothWheel: true,
+        wheelMultiplier: 0.9,
+        touchMultiplier: 1.4,
+      })
+
+      lenisInstance = lenis
+      activeLenis = lenis
+
+      const root = document.documentElement
+      root.style.setProperty('--lenis-scroll', '0px')
+      root.style.setProperty('--lenis-progress', '0')
+
+      lenis.on('scroll', ({ scroll, progress }) => {
+        root.style.setProperty('--lenis-scroll', `${scroll.toFixed(1)}px`)
+        root.style.setProperty('--lenis-progress', `${progress.toFixed(4)}`)
+      })
+
+      const raf = (time) => {
+        lenis.raf(time)
+        rafId = window.requestAnimationFrame(raf)
+      }
       rafId = window.requestAnimationFrame(raf)
-    }
-    rafId = window.requestAnimationFrame(raf)
+    })
 
     return () => {
-      window.cancelAnimationFrame(rafId)
-      lenis.destroy()
-      if (activeLenis === lenis) {
-        activeLenis = null
+      cancelled = true
+      if (rafId) window.cancelAnimationFrame(rafId)
+      if (lenisInstance) {
+        lenisInstance.destroy()
+        if (activeLenis === lenisInstance) {
+          activeLenis = null
+        }
       }
     }
   }, [])
