@@ -1,0 +1,1736 @@
+[
+  {
+    "id": "r01",
+    "title": "Banana Oat Pancakes",
+    "description": "Soft pancakes sweetened with ripe banana.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diet": [
+      "vegetarian"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Rolled oats",
+        "quantity": 120,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Milk",
+        "quantity": 100,
+        "unit": "ml",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Baking powder",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r01.webp"
+  },
+  {
+    "id": "r02",
+    "title": "Overnight Oats with Berries",
+    "description": "Mix it at night and eat it cold in the morning.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diet": [
+      "vegetarian"
+    ],
+    "cookingTimeMinutes": 0,
+    "difficulty": "easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "name": "Rolled oats",
+        "quantity": 60,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Milk",
+        "quantity": 150,
+        "unit": "ml",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Chia seeds",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Mixed berries",
+        "quantity": 80,
+        "unit": "g",
+        "category": "Fruit"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r02.webp"
+  },
+  {
+    "id": "r03",
+    "title": "Spiced Poha",
+    "description": "Flattened rice with turmeric, peas and lemon.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Flattened rice",
+        "quantity": 200,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Green peas",
+        "quantity": 80,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Green chilli",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Vegetable oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 0.5,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Coriander",
+        "quantity": null,
+        "unit": null,
+        "category": "Vegetables"
+      }
+    ],
+    "image": "/images/recipes/r03.webp"
+  },
+  {
+    "id": "r04",
+    "title": "Masala Omelette",
+    "description": "A thin omelette with onion, tomato and chilli.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diet": [
+      "vegetarian",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": 3,
+        "unit": "piece",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Onion",
+        "quantity": 0.5,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Green chilli",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Vegetable oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Salt",
+        "quantity": null,
+        "unit": null,
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r04.webp"
+  },
+  {
+    "id": "r05",
+    "title": "Avocado Toast",
+    "description": "Crisp toast with crushed avocado and lime.",
+    "mealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 2,
+        "unit": "slice",
+        "category": "Bakery"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Lime",
+        "quantity": 0.5,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Black pepper",
+        "quantity": null,
+        "unit": null,
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r05.webp"
+  },
+  {
+    "id": "r06",
+    "title": "Spinach and Feta Scramble",
+    "description": "Creamy eggs folded with spinach and feta.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 10,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": 4,
+        "unit": "piece",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Feta",
+        "quantity": 60,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Butter",
+        "quantity": 10,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      }
+    ],
+    "image": "/images/recipes/r06.webp"
+  },
+  {
+    "id": "r07",
+    "title": "Peanut Butter Banana Toast",
+    "description": "A fast breakfast for busy mornings.",
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 2,
+        "unit": "slice",
+        "category": "Bakery"
+      },
+      {
+        "name": "Peanut butter",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Banana",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      }
+    ],
+    "image": "/images/recipes/r07.webp"
+  },
+  {
+    "id": "r08",
+    "title": "Mango Yogurt Bowl",
+    "description": null,
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "name": "Plain yogurt",
+        "quantity": 200,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Mango",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Almonds",
+        "quantity": 20,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r08.webp"
+  },
+  {
+    "id": "r09",
+    "title": "Aloo Paratha",
+    "description": "Flatbread stuffed with spiced potato.",
+    "mealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "diet": [
+      "vegetarian"
+    ],
+    "cookingTimeMinutes": 45,
+    "difficulty": "medium",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Plain flour",
+        "quantity": 400,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Potato",
+        "quantity": 500,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Green chilli",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Ghee",
+        "quantity": 40,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Salt",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r09.webp"
+  },
+  {
+    "id": "r10",
+    "title": "Dal Bhat",
+    "description": "Lentil soup with rice, a daily favourite in Nepal.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 45,
+    "difficulty": "medium",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Red lentils",
+        "quantity": 250,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Basmati rice",
+        "quantity": 0.4,
+        "unit": "kg",
+        "category": "Pantry"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Ghee",
+        "quantity": 30,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Salt",
+        "quantity": null,
+        "unit": null,
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r10.webp"
+  },
+  {
+    "id": "r11",
+    "title": "Chicken Momo",
+    "description": "Steamed dumplings with a gingery chicken filling.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 75,
+    "difficulty": "hard",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Minced chicken",
+        "quantity": 500,
+        "unit": "g",
+        "category": "Meat & fish"
+      },
+      {
+        "name": "Plain flour",
+        "quantity": 0.4,
+        "unit": "kg",
+        "category": "Pantry"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Cabbage",
+        "quantity": 200,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Ginger",
+        "quantity": 20,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Coriander",
+        "quantity": 20,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r11.webp"
+  },
+  {
+    "id": "r12",
+    "title": "Chickpea Curry",
+    "description": "Chickpeas in a thick tomato and onion sauce.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 35,
+    "difficulty": "easy",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": 480,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Chopped tomatoes",
+        "quantity": 400,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Onion",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Ginger",
+        "quantity": 15,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garam masala",
+        "quantity": 2,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Vegetable oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r12.webp"
+  },
+  {
+    "id": "r13",
+    "title": "Palak Paneer",
+    "description": "Paneer in a smooth spinach sauce.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 40,
+    "difficulty": "medium",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Spinach",
+        "quantity": 0.5,
+        "unit": "kg",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Paneer",
+        "quantity": 250,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Green chilli",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garam masala",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Ghee",
+        "quantity": 20,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      }
+    ],
+    "image": "/images/recipes/r13.webp"
+  },
+  {
+    "id": "r14",
+    "title": "Greek Salad",
+    "description": "Crunchy vegetables with feta and oregano.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 15,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Cucumber",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 3,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Onion",
+        "quantity": 0.5,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Feta",
+        "quantity": 150,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 3,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Oregano",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r14.webp"
+  },
+  {
+    "id": "r15",
+    "title": "Lentil Soup",
+    "description": "A warm soup that freezes well.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 40,
+    "difficulty": "easy",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Red lentils",
+        "quantity": 300,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Vegetable stock",
+        "quantity": 1.2,
+        "unit": "l",
+        "category": "Pantry"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r15.webp"
+  },
+  {
+    "id": "r16",
+    "title": "Tuna Pasta Salad",
+    "description": "Good cold, so it works as a packed lunch.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "diet": [
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "easy",
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": "Penne",
+        "quantity": 250,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Tinned tuna",
+        "quantity": 160,
+        "unit": "g",
+        "category": "Meat & fish"
+      },
+      {
+        "name": "Red pepper",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Cucumber",
+        "quantity": 0.5,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      }
+    ],
+    "image": "/images/recipes/r16.webp"
+  },
+  {
+    "id": "r17",
+    "title": "Hummus and Roast Vegetable Wrap",
+    "description": "Roast vegetables rolled with a quick hummus.",
+    "mealTypes": [
+      "lunch"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 35,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Flour tortilla",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Bakery"
+      },
+      {
+        "name": "Chickpeas",
+        "quantity": 240,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Courgette",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Red pepper",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 0.5,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 1,
+        "unit": "clove",
+        "category": "Vegetables"
+      }
+    ],
+    "image": "/images/recipes/r17.webp"
+  },
+  {
+    "id": "r18",
+    "title": "Quinoa and Black Bean Bowl",
+    "description": "A filling bowl with avocado and lime.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 150,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Black beans",
+        "quantity": 240,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Lime",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Coriander",
+        "quantity": 10,
+        "unit": "g",
+        "category": "Vegetables"
+      }
+    ],
+    "image": "/images/recipes/r18.webp"
+  },
+  {
+    "id": "r19",
+    "title": "Tomato Soup with Cheese Toast",
+    "description": "Smooth tomato soup with toast for dipping.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Chopped tomatoes",
+        "quantity": 800,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Vegetable stock",
+        "quantity": 500,
+        "unit": "ml",
+        "category": "Pantry"
+      },
+      {
+        "name": "Butter",
+        "quantity": 20,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Bread",
+        "quantity": 4,
+        "unit": "slice",
+        "category": "Bakery"
+      },
+      {
+        "name": "Cheddar",
+        "quantity": 80,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      }
+    ],
+    "image": "/images/recipes/r19.webp"
+  },
+  {
+    "id": "r20",
+    "title": "Vegetable Fried Rice",
+    "description": "A quick way to use leftover rice.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "easy",
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": "Basmati rice",
+        "quantity": 300,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Green peas",
+        "quantity": 100,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Vegetable oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "clove",
+        "category": "Vegetables"
+      }
+    ],
+    "image": "/images/recipes/r20.webp"
+  },
+  {
+    "id": "r21",
+    "title": "Spaghetti Bolognese",
+    "description": "Slow-cooked beef and tomato sauce.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [],
+    "cookingTimeMinutes": 50,
+    "difficulty": "medium",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "quantity": 400,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Minced beef",
+        "quantity": 500,
+        "unit": "g",
+        "category": "Meat & fish"
+      },
+      {
+        "name": "Chopped tomatoes",
+        "quantity": 800,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Carrot",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Parmesan",
+        "quantity": 40,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      }
+    ],
+    "image": "/images/recipes/r21.webp"
+  },
+  {
+    "id": "r22",
+    "title": "Mushroom Penne",
+    "description": "Creamy mushrooms with garlic and black pepper.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Penne",
+        "quantity": 200,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Mushroom",
+        "quantity": 300,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Butter",
+        "quantity": 30,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.2,
+        "unit": "l",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Cheddar",
+        "quantity": 50,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Black pepper",
+        "quantity": null,
+        "unit": null,
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r22.webp"
+  },
+  {
+    "id": "r23",
+    "title": "Lemon Salmon with Broccoli",
+    "description": "One tray, one oven and very little washing up.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 25,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Salmon fillet",
+        "quantity": 300,
+        "unit": "g",
+        "category": "Meat & fish"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Salt",
+        "quantity": null,
+        "unit": null,
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r23.webp"
+  },
+  {
+    "id": "r24",
+    "title": "Prawn Pad Thai",
+    "description": "Rice noodles with prawns, egg and peanut.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 30,
+    "difficulty": "medium",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Rice noodles",
+        "quantity": 200,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Prawns",
+        "quantity": 250,
+        "unit": "g",
+        "category": "Meat & fish"
+      },
+      {
+        "name": "Egg",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Peanut butter",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Lime",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Sugar",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Vegetable oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r24.webp"
+  },
+  {
+    "id": "r25",
+    "title": "Black Bean Tacos",
+    "description": "Corn tacos with spiced beans and crisp lettuce.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "easy",
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": "Corn tortilla",
+        "quantity": 6,
+        "unit": "piece",
+        "category": "Bakery"
+      },
+      {
+        "name": "Black beans",
+        "quantity": 400,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Avocado",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Lettuce",
+        "quantity": 0.5,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Lime",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Paprika",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r25.webp"
+  },
+  {
+    "id": "r26",
+    "title": "Tofu Stir-Fry",
+    "description": "Crisp tofu and vegetables in soy and ginger.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free"
+    ],
+    "cookingTimeMinutes": 20,
+    "difficulty": "easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "Tofu",
+        "quantity": 300,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Red pepper",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Ginger",
+        "quantity": 15,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": 3,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Vegetable oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Sesame seeds",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r26.webp"
+  },
+  {
+    "id": "r27",
+    "title": "Aubergine and Coconut Curry",
+    "description": "A mild curry with soft aubergine.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": null,
+    "difficulty": "medium",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Aubergine",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 400,
+        "unit": "ml",
+        "category": "Pantry"
+      },
+      {
+        "name": "Onion",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Ginger",
+        "quantity": 15,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Vegetable oil",
+        "quantity": 3,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Basmati rice",
+        "quantity": 300,
+        "unit": "g",
+        "category": "Pantry"
+      }
+    ],
+    "image": "/images/recipes/r27.webp"
+  },
+  {
+    "id": "r28",
+    "title": "Slow-Roasted Chicken Thighs with Paprika Potatoes, Charred Red Peppers and Lemon Yogurt Sauce",
+    "description": "A relaxed weekend dinner that mostly cooks itself.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 95,
+    "difficulty": "medium",
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "Chicken thigh",
+        "quantity": 1,
+        "unit": "kg",
+        "category": "Meat & fish"
+      },
+      {
+        "name": "Potato",
+        "quantity": 1,
+        "unit": "kg",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Red pepper",
+        "quantity": 3,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Paprika",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 4,
+        "unit": "tbsp",
+        "category": "Pantry"
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Fruit"
+      },
+      {
+        "name": "Plain yogurt",
+        "quantity": 200,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4,
+        "unit": "clove",
+        "category": "Vegetables"
+      }
+    ],
+    "image": "/images/recipes/r28.webp"
+  },
+  {
+    "id": "r29",
+    "title": "Chicken Biryani",
+    "description": "Layered rice and chicken for a big table.",
+    "mealTypes": [
+      "dinner"
+    ],
+    "diet": [
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 90,
+    "difficulty": "hard",
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "Chicken thigh",
+        "quantity": 800,
+        "unit": "g",
+        "category": "Meat & fish"
+      },
+      {
+        "name": "Basmati rice",
+        "quantity": 500,
+        "unit": "g",
+        "category": "Pantry"
+      },
+      {
+        "name": "Plain yogurt",
+        "quantity": 0.25,
+        "unit": "kg",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Onion",
+        "quantity": 3,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Tomato",
+        "quantity": 2,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 6,
+        "unit": "clove",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Ginger",
+        "quantity": 30,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Green chilli",
+        "quantity": 3,
+        "unit": "piece",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Coriander",
+        "quantity": 30,
+        "unit": "g",
+        "category": "Vegetables"
+      },
+      {
+        "name": "Garam masala",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Chilli powder",
+        "quantity": 1,
+        "unit": "tsp",
+        "category": "Spices"
+      },
+      {
+        "name": "Ghee",
+        "quantity": 60,
+        "unit": "g",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Milk",
+        "quantity": 50,
+        "unit": "ml",
+        "category": "Dairy & eggs"
+      },
+      {
+        "name": "Salt",
+        "quantity": 2,
+        "unit": "tsp",
+        "category": "Spices"
+      }
+    ],
+    "image": "/images/recipes/r29.webp"
+  },
+  {
+    "id": "r30",
+    "title": "Baked Potato",
+    "description": "Crisp outside and soft inside.",
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diet": [
+      "vegetarian",
+      "vegan",
+      "dairy-free",
+      "gluten-free"
+    ],
+    "cookingTimeMinutes": 60,
+    "difficulty": "easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "name": "Potato",
+        "quantity": 1,
+        "unit": "piece",
+        "category": "Vegetables"
+      }
+    ],
+    "image": "/images/recipes/r30.webp"
+  }
+]
