@@ -126,7 +126,7 @@ export function WeeklyPlannerGrid() {
           </span>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 [@media(max-width:394px)]:flex-wrap">
           <Button
             variant="outline"
             size="sm"
