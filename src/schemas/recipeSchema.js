@@ -1,8 +1,6 @@
 import { z } from 'zod'
 
-/**
- * Zod validation schema for creating a new custom recipe.
- */
+ // validation schema for creating a new custom recipe. 
 export const ingredientRowSchema = z
   .object({
     name: z
