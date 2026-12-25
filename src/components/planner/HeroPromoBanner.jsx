@@ -53,7 +53,7 @@ export function HeroPromoBanner() {
         className="absolute inset-0 bg-gradient-to-r from-[#131918]/95 via-[#182120]/82 to-transparent"
       />
 
-      <div className="relative z-10 px-4 py-5 sm:px-8 sm:py-6 lg:px-10 lg:py-7">
+      <div className="hero-scrub-content relative z-10 px-4 py-5 sm:px-8 sm:py-6 lg:px-10 lg:py-7">
         <div className="max-w-xl space-y-2.5">
           <h6 className={cn(TYPOGRAPHY.eyebrow, 'text-white/95')}>
             Smart Weekly Meal Planning

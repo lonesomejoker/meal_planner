@@ -6,14 +6,16 @@ import {
   useSensor,
   useSensors,
 } from '@dnd-kit/core'
-import { lazy, Suspense, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { LuClock } from 'react-icons/lu'
+import { useLocation } from 'react-router-dom'
 import { HeroPromoBanner } from '@/components/planner/HeroPromoBanner'
 import { BelowHeroSkeleton } from '@/components/planner/PageSkeleton'
 import { QuickAssignModal } from '@/components/planner/QuickAssignModal'
 import { WeeklyPlannerGrid } from '@/components/planner/WeeklyPlannerGrid'
 import { RecipeListPanel } from '@/components/recipes/RecipeListPanel'
 import { ShoppingListPanel } from '@/components/shopping/ShoppingListPanel'
+import { scrollToSection } from '@/hooks/useLenisScroll'
 import { usePlannerContext } from '@/hooks/usePlannerContext'
 import { getRecipeImageSrcSet } from '@/lib/utils'
 import { formatCookingTime } from '@/utils/recipeFilterUtils'
@@ -28,7 +30,15 @@ const AddRecipeModal = lazy(() => import('@/components/recipes/AddRecipeModal'))
 export default function PlannerPage() {
   const { isLoading, isAddRecipeOpen, handleAssignMeal, handleMoveMeal } =
     usePlannerContext()
+  const location = useLocation()
   const [activeDragRecipe, setActiveDragRecipe] = useState(null)
+
+  useEffect(() => {
+    if (isLoading || !location.hash) return
+    const sectionId = location.hash.slice(1)
+    const timer = window.setTimeout(() => scrollToSection(sectionId), 60)
+    return () => window.clearTimeout(timer)
+  }, [isLoading, location.hash])
 
   const sensors = useSensors(
     useSensor(MouseSensor, {

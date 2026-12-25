@@ -3,6 +3,7 @@ import { FiMove, FiX } from 'react-icons/fi'
 import { LiaPlusSolid } from 'react-icons/lia'
 import { LuUtensils } from 'react-icons/lu'
 import { MdDragIndicator } from 'react-icons/md'
+import { scrollToSection } from '@/hooks/useLenisScroll'
 import { usePlannerContext } from '@/hooks/usePlannerContext'
 import { cn, getRecipeImageSrcSet } from '@/lib/utils'
 
@@ -45,8 +46,8 @@ export function MealSlot({ day, dayLabel, slot, slotLabel }) {
     if (selectedRecipe) {
       handleAssignMeal(day, slot, selectedRecipe.id)
     } else {
-      document.getElementById('recipe-search')?.focus({ preventScroll: false })
-      document.getElementById('section-recipes')?.scrollIntoView({ behavior: 'smooth' })
+      document.getElementById('recipe-search')?.focus({ preventScroll: true })
+      scrollToSection('section-recipes')
     }
   }
 
