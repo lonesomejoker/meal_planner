@@ -109,20 +109,20 @@
   .hero-parallax-img {
     transform: translate3d(
         0,
-        calc(min(var(--lenis-scroll, 0px), 480px) * 0.14 - 16px),
+        calc(min(var(--lenis-scroll, 0px), 480px) * 0.1 - 12px),
         0
       )
-      scale(1.12);
+      scale(1.09);
     will-change: transform;
   }
 
   .hero-scrub-content {
     transform: translate3d(
       0,
-      calc(min(var(--lenis-scroll, 0px), 360px) * -0.045),
+      calc(min(var(--lenis-scroll, 0px), 360px) * -0.03),
       0
     );
-    opacity: calc(1 - min(var(--lenis-scroll, 0px), 420px) / 1400);
+    opacity: calc(1 - min(var(--lenis-scroll, 0px), 420px) / 1800);
     will-change: transform, opacity;
   }
 }

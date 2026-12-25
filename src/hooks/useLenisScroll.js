@@ -23,7 +23,7 @@ export function scrollToSection(sectionId) {
 
   if (activeLenis) {
     activeLenis.scrollTo(targetY, {
-      duration: 0.9,
+      duration: 0.55,
       easing: easeInOutCubic,
     })
     return
@@ -38,7 +38,7 @@ export function scrollToSection(sectionId) {
   const delta = targetY - startY
   if (Math.abs(delta) < 1) return
 
-  const durationMs = 700
+  const durationMs = 450
   const startTime = performance.now()
 
   const step = (now) => {
@@ -68,11 +68,13 @@ export function useLenisScroll() {
     let lenisInstance = null
     let unsubscribeScroll = null
 
-    const updateScrubVars = (scroll, limit) => {
-      const root = document.documentElement
-      const progress = limit > 0 ? Math.min(1, Math.max(0, scroll / limit)) : 0
-      root.style.setProperty('--lenis-scroll', `${scroll.toFixed(1)}px`)
-      root.style.setProperty('--lenis-progress', `${progress.toFixed(4)}`)
+    let lastScrubPx = -1
+
+    const updateScrubVars = (scroll) => {
+      const clamped = Math.min(480, Math.max(0, Math.round(scroll)))
+      if (clamped === lastScrubPx) return
+      lastScrubPx = clamped
+      document.documentElement.style.setProperty('--lenis-scroll', `${clamped}px`)
     }
 
     const teardownLenis = () => {
@@ -87,7 +89,7 @@ export function useLenisScroll() {
         }
         lenisInstance = null
       }
-      updateScrubVars(0, 1)
+      updateScrubVars(0)
     }
 
     const initLenis = () => {
@@ -96,12 +98,12 @@ export function useLenisScroll() {
       import('lenis').then(({ default: Lenis }) => {
         if (cancelled || !desktopQuery.matches || lenisInstance) return
 
-        // Use lerp-only damping (without duration) so wheel/trackpad scrolling glides
-        // with natural inertia instead of restarting a fixed-duration ease every tick.
+        // Use lerp-only damping (without duration) so wheel/trackpad scrolling stays
+        // snappy with subtle inertia instead of feeling sluggish.
         const lenis = new Lenis({
-          lerp: 0.075,
+          lerp: 0.16,
           smoothWheel: true,
-          wheelMultiplier: 0.9,
+          wheelMultiplier: 1,
           autoRaf: true,
           respectReducedMotion: false,
         })
@@ -109,9 +111,9 @@ export function useLenisScroll() {
         lenisInstance = lenis
         activeLenis = lenis
 
-        updateScrubVars(lenis.scroll, lenis.limit)
-        unsubscribeScroll = lenis.on('scroll', ({ scroll, limit }) => {
-          updateScrubVars(scroll, limit)
+        updateScrubVars(lenis.scroll)
+        unsubscribeScroll = lenis.on('scroll', ({ scroll }) => {
+          updateScrubVars(scroll)
         })
       })
     }
